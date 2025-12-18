@@ -1,0 +1,3 @@
+Name: Akaash Emmanuel Rayipudi
+Skills: Python, JavaScript, React, SQL, Java, C, C++
+Experience: Student
